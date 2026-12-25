@@ -6,7 +6,7 @@
 
 ![Doom on the OLED, played by the bot](media/doomek.gif)
 
-The picture above comes straight from the board, pixel for pixel. [Watch 55 seconds with sound](media/clip.mp4) or [download the whole episode](https://github.com/viteckpl/doomek/releases/latest/download/full-episode.mp4) (25 minutes, 66 MB). The sound is rebuilt from the notes sent to the buzzer.
+The picture above comes straight from the board, pixel for pixel. [Watch 55 seconds with sound](media/clip.mp4) or [download the whole episode](https://github.com/viteckpl/doomek/releases/download/v1.0/full-episode.mp4) (25 minutes, 66 MB). The sound is rebuilt from the notes sent to the buzzer.
 
 - The engine is PrBoom, running the original shareware `doom1.wad` at the full 35 tics per second.
 - The bot plans a route through each map (keys, switches, lifts, the secret exit to E1M9), fights, dodges fireballs, collects supplies and kills the two barons at the end.
