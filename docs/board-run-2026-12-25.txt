@@ -1,0 +1,601 @@
+# Serial log of one complete run of Episode 1 on the board, 25 December 2026.
+# This is the run shown in the video: skill 3 (Hurt Me Plenty), 22 minutes 43 seconds of game time, no deaths.
+#
+# Written by the firmware itself and left uncut from power-up to the end of the episode.
+# The firmware wrote it in Polish at the time; the words were translated, the numbers are untouched.
+#
+# How to read it:
+#   "DOOMEK 0:31 E1M2 health 101"        the bot starts a level: game time, level, health
+#   "DOOMEK grid: 1751 ms, 819 KB"       working out the map: time and memory
+#   "DOOMEK 82.2 fps, tics 34.9/s, ..."  every 5 s: frames shown, game speed (35 is full speed), time per frame, free memory
+#   "DOOMEK bot: average 2840 us, ..."   the bot's thinking time per tic (1 tic = 28571 us)
+#   "DOOMEK 22:43 EPISODE FINISHED"      the end
+#
+# Levels: E1M1, E1M2, E1M3, E1M9 (through the secret exit), E1M4, E1M5, E1M6, E1M7, E1M8.
+# Game speed drops at the start of each level, while the bot works out the map, and on the score screens.
+
+DOOMEK recording: 1, port at 2000000
+DOOMEK buzzer: DP* sounds on GPIO2
+DOOMEK 73.7 fps, tics 23.5/s, shrink 2013 us, picture 4277 us, SPI 1357 us, free: internal 117 KB (largest 31), PSRAM 5556 KB
+DOOMEK bot: average 4 us, longest 13 us per tic
+DOOMEK grid: 863 ms, 452 KB
+DOOMEK 0:00 E1M1 health 100
+DOOMEK 62.9 fps, tics 18.5/s, shrink 2040 us, picture 4317 us, SPI 1367 us, free: internal 117 KB (largest 31), PSRAM 4721 KB
+DOOMEK bot: average 10378 us, longest 974190 us per tic
+DOOMEK 74.4 fps, tics 29.1/s, shrink 2015 us, picture 4425 us, SPI 1395 us, free: internal 117 KB (largest 31), PSRAM 4626 KB
+DOOMEK bot: average 2705 us, longest 50239 us per tic
+DOOMEK 67.8 fps, tics 34.9/s, shrink 2163 us, picture 4476 us, SPI 1410 us, free: internal 117 KB (largest 31), PSRAM 4496 KB
+DOOMEK bot: average 3752 us, longest 51545 us per tic
+DOOMEK 82.4 fps, tics 35.0/s, shrink 2017 us, picture 4441 us, SPI 1402 us, free: internal 117 KB (largest 31), PSRAM 4418 KB
+DOOMEK bot: average 2593 us, longest 36241 us per tic
+DOOMEK 71.9 fps, tics 34.9/s, shrink 2178 us, picture 4474 us, SPI 1409 us, free: internal 117 KB (largest 31), PSRAM 4377 KB
+DOOMEK bot: average 1909 us, longest 21643 us per tic
+DOOMEK 112.5 fps, tics 34.9/s, shrink 2015 us, picture 4423 us, SPI 1387 us, free: internal 117 KB (largest 31), PSRAM 4367 KB
+DOOMEK bot: average 1192 us, longest 5119 us per tic
+DOOMEK 89.9 fps, tics 27.3/s, shrink 2052 us, picture 4336 us, SPI 1362 us, free: internal 117 KB (largest 31), PSRAM 4248 KB
+DOOMEK bot: average 120 us, longest 1184 us per tic
+DOOMEK 77.9 fps, tics 25.6/s, shrink 2011 us, picture 4329 us, SPI 1359 us, free: internal 117 KB (largest 31), PSRAM 3716 KB
+DOOMEK bot: average 13 us, longest 22 us per tic
+DOOMEK grid: 1757 ms, 819 KB
+DOOMEK 0:31 E1M2 health 101
+DOOMEK 53.8 fps, tics 21.1/s, shrink 2079 us, picture 4407 us, SPI 1394 us, free: internal 117 KB (largest 31), PSRAM 3765 KB
+DOOMEK bot: average 24132 us, longest 2247551 us per tic
+DOOMEK 94.5 fps, tics 34.9/s, shrink 2042 us, picture 4427 us, SPI 1396 us, free: internal 117 KB (largest 31), PSRAM 3759 KB
+DOOMEK bot: average 3202 us, longest 36988 us per tic
+DOOMEK 64.9 fps, tics 34.9/s, shrink 2036 us, picture 4501 us, SPI 1411 us, free: internal 117 KB (largest 31), PSRAM 3714 KB
+DOOMEK bot: average 3011 us, longest 11727 us per tic
+DOOMEK 73.8 fps, tics 34.9/s, shrink 2040 us, picture 4454 us, SPI 1405 us, free: internal 117 KB (largest 31), PSRAM 3698 KB
+DOOMEK bot: average 3055 us, longest 49566 us per tic
+DOOMEK 79.1 fps, tics 35.1/s, shrink 2178 us, picture 4440 us, SPI 1403 us, free: internal 117 KB (largest 31), PSRAM 3692 KB
+DOOMEK bot: average 3895 us, longest 51207 us per tic
+DOOMEK 70.3 fps, tics 34.9/s, shrink 2209 us, picture 4492 us, SPI 1407 us, free: internal 117 KB (largest 31), PSRAM 3689 KB
+DOOMEK bot: average 4554 us, longest 52260 us per tic
+DOOMEK 73.3 fps, tics 34.9/s, shrink 2214 us, picture 4453 us, SPI 1405 us, free: internal 117 KB (largest 31), PSRAM 3689 KB
+DOOMEK bot: average 4478 us, longest 53764 us per tic
+DOOMEK 74.9 fps, tics 34.9/s, shrink 2124 us, picture 4435 us, SPI 1401 us, free: internal 117 KB (largest 31), PSRAM 3649 KB
+DOOMEK bot: average 4641 us, longest 51570 us per tic
+DOOMEK 74.1 fps, tics 34.9/s, shrink 2036 us, picture 4460 us, SPI 1405 us, free: internal 117 KB (largest 31), PSRAM 3616 KB
+DOOMEK bot: average 4398 us, longest 55170 us per tic
+DOOMEK 76.4 fps, tics 35.1/s, shrink 2194 us, picture 4471 us, SPI 1406 us, free: internal 117 KB (largest 31), PSRAM 3616 KB
+DOOMEK bot: average 4361 us, longest 52596 us per tic
+DOOMEK 86.3 fps, tics 34.9/s, shrink 2177 us, picture 4444 us, SPI 1397 us, free: internal 117 KB (largest 31), PSRAM 3584 KB
+DOOMEK bot: average 3561 us, longest 52007 us per tic
+DOOMEK 71.7 fps, tics 34.9/s, shrink 2174 us, picture 4464 us, SPI 1406 us, free: internal 117 KB (largest 31), PSRAM 3535 KB
+DOOMEK bot: average 3435 us, longest 29750 us per tic
+DOOMEK 83.4 fps, tics 35.0/s, shrink 2018 us, picture 4450 us, SPI 1404 us, free: internal 117 KB (largest 31), PSRAM 3508 KB
+DOOMEK bot: average 2987 us, longest 16981 us per tic
+DOOMEK 72.3 fps, tics 34.9/s, shrink 2096 us, picture 4444 us, SPI 1413 us, free: internal 117 KB (largest 31), PSRAM 3494 KB
+DOOMEK bot: average 3066 us, longest 7309 us per tic
+DOOMEK 93.7 fps, tics 34.9/s, shrink 2177 us, picture 4397 us, SPI 1395 us, free: internal 117 KB (largest 31), PSRAM 3475 KB
+DOOMEK bot: average 2367 us, longest 20101 us per tic
+DOOMEK 83.5 fps, tics 34.9/s, shrink 2016 us, picture 4456 us, SPI 1402 us, free: internal 117 KB (largest 31), PSRAM 3391 KB
+DOOMEK bot: average 2749 us, longest 11067 us per tic
+DOOMEK 70.2 fps, tics 31.4/s, shrink 2034 us, picture 4450 us, SPI 1403 us, free: internal 117 KB (largest 31), PSRAM 3271 KB
+DOOMEK bot: average 2493 us, longest 7742 us per tic
+DOOMEK 94.9 fps, tics 31.1/s, shrink 2215 us, picture 4328 us, SPI 1360 us, free: internal 117 KB (largest 31), PSRAM 3379 KB
+DOOMEK bot: average 13 us, longest 18 us per tic
+DOOMEK grid: 1899 ms, 665 KB
+DOOMEK 2:01 E1M3 health 100
+DOOMEK 59.8 fps, tics 19.8/s, shrink 2011 us, picture 4327 us, SPI 1359 us, free: internal 117 KB (largest 31), PSRAM 3479 KB
+DOOMEK bot: average 12 us, longest 19 us per tic
+DOOMEK 45.6 fps, tics 20.1/s, shrink 2016 us, picture 4431 us, SPI 1396 us, free: internal 117 KB (largest 31), PSRAM 3475 KB
+DOOMEK bot: average 36135 us, longest 3187898 us per tic
+DOOMEK 55.9 fps, tics 34.9/s, shrink 2036 us, picture 4493 us, SPI 1416 us, free: internal 117 KB (largest 31), PSRAM 3468 KB
+DOOMEK bot: average 4670 us, longest 19774 us per tic
+DOOMEK 68.9 fps, tics 34.9/s, shrink 2015 us, picture 4464 us, SPI 1404 us, free: internal 117 KB (largest 31), PSRAM 3468 KB
+DOOMEK bot: average 4091 us, longest 19691 us per tic
+DOOMEK 65.5 fps, tics 34.8/s, shrink 2023 us, picture 4473 us, SPI 1407 us, free: internal 117 KB (largest 31), PSRAM 3313 KB
+DOOMEK bot: average 4072 us, longest 18235 us per tic
+DOOMEK 77.3 fps, tics 34.9/s, shrink 2022 us, picture 4457 us, SPI 1405 us, free: internal 117 KB (largest 31), PSRAM 3310 KB
+DOOMEK bot: average 3436 us, longest 12985 us per tic
+DOOMEK 89.7 fps, tics 35.0/s, shrink 2011 us, picture 4447 us, SPI 1397 us, free: internal 117 KB (largest 31), PSRAM 3310 KB
+DOOMEK bot: average 3177 us, longest 25826 us per tic
+DOOMEK 70.5 fps, tics 34.9/s, shrink 2082 us, picture 4485 us, SPI 1406 us, free: internal 117 KB (largest 31), PSRAM 3309 KB
+DOOMEK bot: average 3363 us, longest 22671 us per tic
+DOOMEK 86.7 fps, tics 34.9/s, shrink 2016 us, picture 4432 us, SPI 1401 us, free: internal 117 KB (largest 31), PSRAM 3259 KB
+DOOMEK bot: average 2972 us, longest 13078 us per tic
+DOOMEK 79.9 fps, tics 34.9/s, shrink 2041 us, picture 4460 us, SPI 1406 us, free: internal 117 KB (largest 31), PSRAM 3200 KB
+DOOMEK bot: average 2799 us, longest 9328 us per tic
+DOOMEK 104.5 fps, tics 34.9/s, shrink 2184 us, picture 4461 us, SPI 1392 us, free: internal 117 KB (largest 31), PSRAM 3200 KB
+DOOMEK bot: average 2545 us, longest 2958 us per tic
+DOOMEK 99.9 fps, tics 34.9/s, shrink 2086 us, picture 4461 us, SPI 1395 us, free: internal 117 KB (largest 31), PSRAM 3200 KB
+DOOMEK bot: average 2564 us, longest 4791 us per tic
+DOOMEK 93.1 fps, tics 34.9/s, shrink 2038 us, picture 4460 us, SPI 1397 us, free: internal 117 KB (largest 31), PSRAM 3200 KB
+DOOMEK bot: average 2646 us, longest 5093 us per tic
+DOOMEK 105.3 fps, tics 34.9/s, shrink 2020 us, picture 4457 us, SPI 1391 us, free: internal 117 KB (largest 31), PSRAM 3200 KB
+DOOMEK bot: average 2525 us, longest 2981 us per tic
+DOOMEK 103.4 fps, tics 35.0/s, shrink 2176 us, picture 4463 us, SPI 1392 us, free: internal 117 KB (largest 31), PSRAM 3200 KB
+DOOMEK bot: average 2537 us, longest 4034 us per tic
+DOOMEK 98.5 fps, tics 34.9/s, shrink 2077 us, picture 4449 us, SPI 1392 us, free: internal 117 KB (largest 31), PSRAM 3200 KB
+DOOMEK bot: average 2932 us, longest 50768 us per tic
+DOOMEK 80.5 fps, tics 34.9/s, shrink 2179 us, picture 4453 us, SPI 1400 us, free: internal 117 KB (largest 31), PSRAM 3200 KB
+DOOMEK bot: average 3032 us, longest 12495 us per tic
+DOOMEK 86.9 fps, tics 34.9/s, shrink 2064 us, picture 4410 us, SPI 1401 us, free: internal 117 KB (largest 31), PSRAM 3184 KB
+DOOMEK bot: average 3125 us, longest 44456 us per tic
+DOOMEK 77.6 fps, tics 34.9/s, shrink 2012 us, picture 4433 us, SPI 1405 us, free: internal 117 KB (largest 31), PSRAM 3177 KB
+DOOMEK bot: average 3328 us, longest 32855 us per tic
+DOOMEK 88.4 fps, tics 35.1/s, shrink 2048 us, picture 4410 us, SPI 1397 us, free: internal 117 KB (largest 31), PSRAM 3166 KB
+DOOMEK bot: average 2633 us, longest 11022 us per tic
+DOOMEK 99.4 fps, tics 34.9/s, shrink 2177 us, picture 4378 us, SPI 1393 us, free: internal 117 KB (largest 31), PSRAM 3155 KB
+DOOMEK bot: average 3042 us, longest 55397 us per tic
+DOOMEK 96.1 fps, tics 34.9/s, shrink 2177 us, picture 4403 us, SPI 1394 us, free: internal 117 KB (largest 31), PSRAM 3116 KB
+DOOMEK bot: average 3119 us, longest 49173 us per tic
+DOOMEK 84.1 fps, tics 34.9/s, shrink 2179 us, picture 4468 us, SPI 1402 us, free: internal 117 KB (largest 31), PSRAM 3116 KB
+DOOMEK bot: average 3167 us, longest 42003 us per tic
+DOOMEK 72.8 fps, tics 34.9/s, shrink 2065 us, picture 4474 us, SPI 1408 us, free: internal 117 KB (largest 31), PSRAM 3094 KB
+DOOMEK bot: average 2987 us, longest 8573 us per tic
+DOOMEK 85.9 fps, tics 35.0/s, shrink 2177 us, picture 4430 us, SPI 1401 us, free: internal 117 KB (largest 31), PSRAM 3071 KB
+DOOMEK bot: average 3259 us, longest 51083 us per tic
+DOOMEK 59.6 fps, tics 34.9/s, shrink 2019 us, picture 4488 us, SPI 1419 us, free: internal 117 KB (largest 31), PSRAM 3071 KB
+DOOMEK bot: average 3479 us, longest 6944 us per tic
+DOOMEK 64.5 fps, tics 34.9/s, shrink 2012 us, picture 4482 us, SPI 1413 us, free: internal 117 KB (largest 31), PSRAM 3059 KB
+DOOMEK bot: average 3311 us, longest 11023 us per tic
+DOOMEK 85.6 fps, tics 35.1/s, shrink 2019 us, picture 4451 us, SPI 1401 us, free: internal 117 KB (largest 31), PSRAM 3059 KB
+DOOMEK bot: average 2761 us, longest 11360 us per tic
+DOOMEK 87.1 fps, tics 27.5/s, shrink 2183 us, picture 4381 us, SPI 1378 us, free: internal 117 KB (largest 31), PSRAM 3020 KB
+DOOMEK bot: average 1581 us, longest 7710 us per tic
+DOOMEK 103.7 fps, tics 34.9/s, shrink 2177 us, picture 4329 us, SPI 1360 us, free: internal 117 KB (largest 31), PSRAM 3014 KB
+DOOMEK bot: average 14 us, longest 20 us per tic
+DOOMEK grid: 1001 ms, 586 KB
+DOOMEK 4:24 E1M9 health 97
+DOOMEK 42.1 fps, tics 16.9/s, shrink 2019 us, picture 4371 us, SPI 1381 us, free: internal 117 KB (largest 31), PSRAM 3095 KB
+DOOMEK bot: average 20389 us, longest 1484170 us per tic
+DOOMEK 63.3 fps, tics 34.9/s, shrink 2036 us, picture 4493 us, SPI 1413 us, free: internal 117 KB (largest 31), PSRAM 3078 KB
+DOOMEK bot: average 5119 us, longest 51655 us per tic
+DOOMEK 68.3 fps, tics 34.9/s, shrink 2178 us, picture 4480 us, SPI 1410 us, free: internal 117 KB (largest 31), PSRAM 3072 KB
+DOOMEK bot: average 4453 us, longest 50595 us per tic
+DOOMEK 74.1 fps, tics 34.9/s, shrink 2129 us, picture 4460 us, SPI 1408 us, free: internal 117 KB (largest 31), PSRAM 3070 KB
+DOOMEK bot: average 3920 us, longest 56228 us per tic
+DOOMEK 100.1 fps, tics 34.9/s, shrink 2055 us, picture 4410 us, SPI 1397 us, free: internal 117 KB (largest 31), PSRAM 3070 KB
+DOOMEK bot: average 3084 us, longest 42487 us per tic
+DOOMEK 88.0 fps, tics 35.0/s, shrink 2185 us, picture 4419 us, SPI 1402 us, free: internal 117 KB (largest 31), PSRAM 3054 KB
+DOOMEK bot: average 2918 us, longest 5243 us per tic
+DOOMEK 67.3 fps, tics 35.0/s, shrink 2012 us, picture 4454 us, SPI 1412 us, free: internal 117 KB (largest 31), PSRAM 3054 KB
+DOOMEK bot: average 3918 us, longest 48315 us per tic
+DOOMEK 64.8 fps, tics 34.9/s, shrink 2077 us, picture 4463 us, SPI 1410 us, free: internal 117 KB (largest 31), PSRAM 3048 KB
+DOOMEK bot: average 3650 us, longest 51541 us per tic
+DOOMEK 87.1 fps, tics 34.9/s, shrink 2017 us, picture 4416 us, SPI 1397 us, free: internal 117 KB (largest 31), PSRAM 3048 KB
+DOOMEK bot: average 3239 us, longest 44298 us per tic
+DOOMEK 68.7 fps, tics 34.9/s, shrink 2034 us, picture 4454 us, SPI 1412 us, free: internal 117 KB (largest 31), PSRAM 3003 KB
+DOOMEK bot: average 4732 us, longest 28424 us per tic
+DOOMEK 66.3 fps, tics 34.9/s, shrink 2036 us, picture 4461 us, SPI 1414 us, free: internal 117 KB (largest 31), PSRAM 3003 KB
+DOOMEK bot: average 4288 us, longest 63570 us per tic
+DOOMEK 80.8 fps, tics 35.1/s, shrink 2179 us, picture 4419 us, SPI 1401 us, free: internal 117 KB (largest 31), PSRAM 3003 KB
+DOOMEK bot: average 3572 us, longest 65661 us per tic
+DOOMEK 66.0 fps, tics 34.9/s, shrink 2036 us, picture 4464 us, SPI 1412 us, free: internal 117 KB (largest 31), PSRAM 3000 KB
+DOOMEK bot: average 4621 us, longest 63981 us per tic
+DOOMEK 88.7 fps, tics 34.9/s, shrink 2024 us, picture 4412 us, SPI 1401 us, free: internal 117 KB (largest 31), PSRAM 3000 KB
+DOOMEK bot: average 2469 us, longest 21902 us per tic
+DOOMEK 79.3 fps, tics 34.9/s, shrink 2036 us, picture 4421 us, SPI 1400 us, free: internal 117 KB (largest 31), PSRAM 2986 KB
+DOOMEK bot: average 3240 us, longest 20708 us per tic
+DOOMEK 51.9 fps, tics 34.9/s, shrink 2040 us, picture 4493 us, SPI 1421 us, free: internal 117 KB (largest 31), PSRAM 2975 KB
+DOOMEK bot: average 4292 us, longest 19586 us per tic
+DOOMEK 52.6 fps, tics 34.8/s, shrink 2022 us, picture 4489 us, SPI 1421 us, free: internal 117 KB (largest 31), PSRAM 2967 KB
+DOOMEK bot: average 3575 us, longest 17911 us per tic
+DOOMEK 73.1 fps, tics 34.9/s, shrink 2215 us, picture 4446 us, SPI 1407 us, free: internal 117 KB (largest 31), PSRAM 2967 KB
+DOOMEK bot: average 2648 us, longest 17576 us per tic
+DOOMEK 79.9 fps, tics 34.9/s, shrink 2045 us, picture 4436 us, SPI 1404 us, free: internal 117 KB (largest 31), PSRAM 2967 KB
+DOOMEK bot: average 2412 us, longest 18748 us per tic
+DOOMEK 65.5 fps, tics 35.0/s, shrink 2013 us, picture 4470 us, SPI 1411 us, free: internal 117 KB (largest 31), PSRAM 2967 KB
+DOOMEK bot: average 3622 us, longest 97180 us per tic
+DOOMEK 77.5 fps, tics 34.8/s, shrink 2036 us, picture 4460 us, SPI 1405 us, free: internal 117 KB (largest 31), PSRAM 2967 KB
+DOOMEK bot: average 4026 us, longest 90961 us per tic
+DOOMEK 55.0 fps, tics 35.0/s, shrink 2174 us, picture 4514 us, SPI 1421 us, free: internal 117 KB (largest 31), PSRAM 2967 KB
+DOOMEK bot: average 5151 us, longest 97206 us per tic
+DOOMEK 90.1 fps, tics 34.9/s, shrink 2017 us, picture 4410 us, SPI 1401 us, free: internal 117 KB (largest 31), PSRAM 2957 KB
+DOOMEK bot: average 2989 us, longest 84720 us per tic
+DOOMEK 94.1 fps, tics 34.9/s, shrink 2175 us, picture 4412 us, SPI 1401 us, free: internal 117 KB (largest 31), PSRAM 2946 KB
+DOOMEK bot: average 2679 us, longest 93564 us per tic
+DOOMEK 91.3 fps, tics 34.9/s, shrink 2019 us, picture 4405 us, SPI 1400 us, free: internal 117 KB (largest 31), PSRAM 2946 KB
+DOOMEK bot: average 2482 us, longest 46183 us per tic
+DOOMEK 110.9 fps, tics 35.1/s, shrink 2181 us, picture 4350 us, SPI 1393 us, free: internal 117 KB (largest 31), PSRAM 2946 KB
+DOOMEK bot: average 2331 us, longest 49159 us per tic
+DOOMEK 88.7 fps, tics 34.9/s, shrink 2217 us, picture 4411 us, SPI 1400 us, free: internal 117 KB (largest 31), PSRAM 2946 KB
+DOOMEK bot: average 3244 us, longest 98327 us per tic
+DOOMEK 109.7 fps, tics 34.9/s, shrink 2389 us, picture 4374 us, SPI 1392 us, free: internal 117 KB (largest 31), PSRAM 2946 KB
+DOOMEK bot: average 2512 us, longest 46900 us per tic
+DOOMEK 70.3 fps, tics 34.9/s, shrink 2074 us, picture 4437 us, SPI 1412 us, free: internal 117 KB (largest 31), PSRAM 2937 KB
+DOOMEK bot: average 3451 us, longest 48413 us per tic
+DOOMEK 62.5 fps, tics 27.7/s, shrink 2037 us, picture 4419 us, SPI 1393 us, free: internal 117 KB (largest 31), PSRAM 2937 KB
+DOOMEK bot: average 2992 us, longest 64052 us per tic
+DOOMEK 103.9 fps, tics 34.9/s, shrink 2037 us, picture 4331 us, SPI 1361 us, free: internal 117 KB (largest 31), PSRAM 2937 KB
+DOOMEK bot: average 14 us, longest 23 us per tic
+DOOMEK grid: 1294 ms, 684 KB
+DOOMEK 6:56 E1M4 health 44
+DOOMEK 50.4 fps, tics 15.1/s, shrink 2210 us, picture 4335 us, SPI 1366 us, free: internal 117 KB (largest 31), PSRAM 2796 KB
+DOOMEK bot: average 23933 us, longest 1756359 us per tic
+DOOMEK 80.8 fps, tics 35.0/s, shrink 2036 us, picture 4447 us, SPI 1400 us, free: internal 117 KB (largest 31), PSRAM 2784 KB
+DOOMEK bot: average 4396 us, longest 55966 us per tic
+DOOMEK 59.2 fps, tics 34.9/s, shrink 2175 us, picture 4474 us, SPI 1414 us, free: internal 117 KB (largest 31), PSRAM 2774 KB
+DOOMEK bot: average 4425 us, longest 55485 us per tic
+DOOMEK 73.5 fps, tics 34.9/s, shrink 2184 us, picture 4442 us, SPI 1409 us, free: internal 117 KB (largest 31), PSRAM 2770 KB
+DOOMEK bot: average 4141 us, longest 64807 us per tic
+DOOMEK 91.2 fps, tics 34.9/s, shrink 2062 us, picture 4411 us, SPI 1397 us, free: internal 117 KB (largest 31), PSRAM 2768 KB
+DOOMEK bot: average 3986 us, longest 52941 us per tic
+DOOMEK 59.6 fps, tics 35.1/s, shrink 2103 us, picture 4503 us, SPI 1414 us, free: internal 117 KB (largest 31), PSRAM 2744 KB
+DOOMEK bot: average 4403 us, longest 28144 us per tic
+DOOMEK 64.7 fps, tics 34.9/s, shrink 2176 us, picture 4470 us, SPI 1407 us, free: internal 117 KB (largest 31), PSRAM 2712 KB
+DOOMEK bot: average 5558 us, longest 128087 us per tic
+DOOMEK 72.3 fps, tics 33.9/s, shrink 2022 us, picture 4473 us, SPI 1408 us, free: internal 117 KB (largest 31), PSRAM 2712 KB
+DOOMEK bot: average 5806 us, longest 123698 us per tic
+DOOMEK 83.9 fps, tics 35.9/s, shrink 2141 us, picture 4448 us, SPI 1400 us, free: internal 117 KB (largest 31), PSRAM 2712 KB
+DOOMEK bot: average 4661 us, longest 122182 us per tic
+DOOMEK 65.4 fps, tics 34.9/s, shrink 2122 us, picture 4487 us, SPI 1412 us, free: internal 117 KB (largest 31), PSRAM 2712 KB
+DOOMEK bot: average 5067 us, longest 81457 us per tic
+DOOMEK 85.1 fps, tics 35.0/s, shrink 2210 us, picture 4467 us, SPI 1400 us, free: internal 117 KB (largest 31), PSRAM 2712 KB
+DOOMEK bot: average 2767 us, longest 26115 us per tic
+DOOMEK 81.7 fps, tics 34.9/s, shrink 2178 us, picture 4460 us, SPI 1406 us, free: internal 117 KB (largest 31), PSRAM 2712 KB
+DOOMEK bot: average 3457 us, longest 17650 us per tic
+DOOMEK 84.7 fps, tics 34.9/s, shrink 2177 us, picture 4453 us, SPI 1404 us, free: internal 117 KB (largest 31), PSRAM 2712 KB
+DOOMEK bot: average 3122 us, longest 35700 us per tic
+DOOMEK 86.5 fps, tics 34.9/s, shrink 2068 us, picture 4438 us, SPI 1401 us, free: internal 117 KB (largest 31), PSRAM 2712 KB
+DOOMEK bot: average 2966 us, longest 9860 us per tic
+DOOMEK 86.3 fps, tics 34.9/s, shrink 2012 us, picture 4437 us, SPI 1401 us, free: internal 117 KB (largest 31), PSRAM 2703 KB
+DOOMEK bot: average 2613 us, longest 9618 us per tic
+DOOMEK 77.5 fps, tics 34.9/s, shrink 2023 us, picture 4453 us, SPI 1403 us, free: internal 117 KB (largest 31), PSRAM 2693 KB
+DOOMEK bot: average 3201 us, longest 110725 us per tic
+DOOMEK 64.0 fps, tics 35.1/s, shrink 2023 us, picture 4461 us, SPI 1412 us, free: internal 117 KB (largest 31), PSRAM 2683 KB
+DOOMEK bot: average 6120 us, longest 115858 us per tic
+DOOMEK 90.2 fps, tics 34.9/s, shrink 2015 us, picture 4418 us, SPI 1397 us, free: internal 117 KB (largest 31), PSRAM 2683 KB
+DOOMEK bot: average 4248 us, longest 117918 us per tic
+DOOMEK 76.1 fps, tics 34.9/s, shrink 2180 us, picture 4434 us, SPI 1401 us, free: internal 117 KB (largest 31), PSRAM 2683 KB
+DOOMEK bot: average 5288 us, longest 112847 us per tic
+DOOMEK 77.7 fps, tics 34.9/s, shrink 2175 us, picture 4420 us, SPI 1403 us, free: internal 117 KB (largest 31), PSRAM 2683 KB
+DOOMEK bot: average 5220 us, longest 123150 us per tic
+DOOMEK 61.7 fps, tics 34.9/s, shrink 2083 us, picture 4454 us, SPI 1411 us, free: internal 117 KB (largest 31), PSRAM 2683 KB
+DOOMEK bot: average 3885 us, longest 65810 us per tic
+DOOMEK 90.4 fps, tics 35.0/s, shrink 2210 us, picture 4464 us, SPI 1397 us, free: internal 117 KB (largest 31), PSRAM 2683 KB
+DOOMEK bot: average 2463 us, longest 22444 us per tic
+DOOMEK 87.2 fps, tics 27.5/s, shrink 2021 us, picture 4323 us, SPI 1362 us, free: internal 117 KB (largest 31), PSRAM 2683 KB
+DOOMEK bot: average 144 us, longest 2139 us per tic
+DOOMEK grid: 1171 ms, 529 KB
+DOOMEK 8:50 E1M5 health 101
+DOOMEK 74.8 fps, tics 25.3/s, shrink 2011 us, picture 4328 us, SPI 1359 us, free: internal 117 KB (largest 31), PSRAM 2785 KB
+DOOMEK bot: average 12 us, longest 19 us per tic
+DOOMEK 61.5 fps, tics 26.3/s, shrink 2092 us, picture 4436 us, SPI 1398 us, free: internal 117 KB (largest 31), PSRAM 2839 KB
+DOOMEK bot: average 15753 us, longest 1514760 us per tic
+DOOMEK 70.9 fps, tics 34.9/s, shrink 2178 us, picture 4469 us, SPI 1409 us, free: internal 117 KB (largest 31), PSRAM 2816 KB
+DOOMEK bot: average 4797 us, longest 18640 us per tic
+DOOMEK 78.3 fps, tics 34.9/s, shrink 2025 us, picture 4464 us, SPI 1403 us, free: internal 117 KB (largest 31), PSRAM 2816 KB
+DOOMEK bot: average 4098 us, longest 17061 us per tic
+DOOMEK 74.1 fps, tics 34.9/s, shrink 2109 us, picture 4486 us, SPI 1405 us, free: internal 117 KB (largest 31), PSRAM 2816 KB
+DOOMEK bot: average 3902 us, longest 16370 us per tic
+DOOMEK 85.5 fps, tics 34.9/s, shrink 2015 us, picture 4451 us, SPI 1399 us, free: internal 117 KB (largest 31), PSRAM 2816 KB
+DOOMEK bot: average 3795 us, longest 37490 us per tic
+DOOMEK 80.1 fps, tics 34.9/s, shrink 2153 us, picture 4447 us, SPI 1403 us, free: internal 117 KB (largest 31), PSRAM 2814 KB
+DOOMEK bot: average 3959 us, longest 37731 us per tic
+DOOMEK 85.5 fps, tics 35.1/s, shrink 2077 us, picture 4448 us, SPI 1401 us, free: internal 117 KB (largest 31), PSRAM 2814 KB
+DOOMEK bot: average 3846 us, longest 7146 us per tic
+DOOMEK 78.0 fps, tics 34.9/s, shrink 2208 us, picture 4458 us, SPI 1403 us, free: internal 117 KB (largest 31), PSRAM 2814 KB
+DOOMEK bot: average 3709 us, longest 39345 us per tic
+DOOMEK 77.3 fps, tics 34.9/s, shrink 2016 us, picture 4473 us, SPI 1404 us, free: internal 117 KB (largest 31), PSRAM 2814 KB
+DOOMEK bot: average 3620 us, longest 38473 us per tic
+DOOMEK 76.1 fps, tics 34.9/s, shrink 2071 us, picture 4456 us, SPI 1406 us, free: internal 117 KB (largest 31), PSRAM 2814 KB
+DOOMEK bot: average 4428 us, longest 8470 us per tic
+DOOMEK 60.9 fps, tics 34.9/s, shrink 2091 us, picture 4492 us, SPI 1418 us, free: internal 117 KB (largest 31), PSRAM 2814 KB
+DOOMEK bot: average 4618 us, longest 7495 us per tic
+DOOMEK 74.7 fps, tics 35.0/s, shrink 2064 us, picture 4458 us, SPI 1404 us, free: internal 117 KB (largest 31), PSRAM 2814 KB
+DOOMEK bot: average 3798 us, longest 55435 us per tic
+DOOMEK 75.3 fps, tics 34.9/s, shrink 2019 us, picture 4464 us, SPI 1404 us, free: internal 117 KB (largest 31), PSRAM 2814 KB
+DOOMEK bot: average 4636 us, longest 52228 us per tic
+DOOMEK 65.8 fps, tics 35.0/s, shrink 2016 us, picture 4487 us, SPI 1412 us, free: internal 117 KB (largest 31), PSRAM 2814 KB
+DOOMEK bot: average 5285 us, longest 51529 us per tic
+DOOMEK 63.3 fps, tics 34.9/s, shrink 2018 us, picture 4485 us, SPI 1413 us, free: internal 117 KB (largest 31), PSRAM 2814 KB
+DOOMEK bot: average 4939 us, longest 49679 us per tic
+DOOMEK 77.5 fps, tics 34.9/s, shrink 2023 us, picture 4446 us, SPI 1401 us, free: internal 117 KB (largest 31), PSRAM 2814 KB
+DOOMEK bot: average 4253 us, longest 50392 us per tic
+DOOMEK 82.0 fps, tics 35.0/s, shrink 2013 us, picture 4443 us, SPI 1401 us, free: internal 117 KB (largest 31), PSRAM 2814 KB
+DOOMEK bot: average 4421 us, longest 47255 us per tic
+DOOMEK 73.5 fps, tics 34.9/s, shrink 2087 us, picture 4454 us, SPI 1408 us, free: internal 117 KB (largest 31), PSRAM 2814 KB
+DOOMEK bot: average 5120 us, longest 35146 us per tic
+DOOMEK 62.1 fps, tics 34.9/s, shrink 2152 us, picture 4514 us, SPI 1411 us, free: internal 117 KB (largest 31), PSRAM 2814 KB
+DOOMEK bot: average 4606 us, longest 31441 us per tic
+DOOMEK 60.7 fps, tics 35.0/s, shrink 2039 us, picture 4498 us, SPI 1414 us, free: internal 117 KB (largest 31), PSRAM 2807 KB
+DOOMEK bot: average 4550 us, longest 25524 us per tic
+DOOMEK 60.1 fps, tics 34.9/s, shrink 2015 us, picture 4499 us, SPI 1417 us, free: internal 117 KB (largest 31), PSRAM 2807 KB
+DOOMEK bot: average 4220 us, longest 22066 us per tic
+DOOMEK 62.3 fps, tics 34.9/s, shrink 2097 us, picture 4489 us, SPI 1419 us, free: internal 117 KB (largest 31), PSRAM 2807 KB
+DOOMEK bot: average 3914 us, longest 36065 us per tic
+DOOMEK 86.3 fps, tics 35.0/s, shrink 2012 us, picture 4436 us, SPI 1400 us, free: internal 117 KB (largest 31), PSRAM 2807 KB
+DOOMEK bot: average 2781 us, longest 11067 us per tic
+DOOMEK 64.4 fps, tics 34.9/s, shrink 2090 us, picture 4478 us, SPI 1413 us, free: internal 117 KB (largest 31), PSRAM 2807 KB
+DOOMEK bot: average 4190 us, longest 33064 us per tic
+DOOMEK 64.3 fps, tics 34.9/s, shrink 2161 us, picture 4481 us, SPI 1414 us, free: internal 117 KB (largest 31), PSRAM 2807 KB
+DOOMEK bot: average 3895 us, longest 38928 us per tic
+DOOMEK 81.4 fps, tics 34.9/s, shrink 2016 us, picture 4451 us, SPI 1401 us, free: internal 117 KB (largest 31), PSRAM 2807 KB
+DOOMEK bot: average 2958 us, longest 25130 us per tic
+DOOMEK 102.8 fps, tics 35.0/s, shrink 2175 us, picture 4454 us, SPI 1393 us, free: internal 117 KB (largest 31), PSRAM 2786 KB
+DOOMEK bot: average 2598 us, longest 19609 us per tic
+DOOMEK 76.7 fps, tics 34.9/s, shrink 2176 us, picture 4480 us, SPI 1404 us, free: internal 117 KB (largest 31), PSRAM 2786 KB
+DOOMEK bot: average 3350 us, longest 23916 us per tic
+DOOMEK 110.0 fps, tics 34.9/s, shrink 2272 us, picture 4441 us, SPI 1390 us, free: internal 117 KB (largest 31), PSRAM 2786 KB
+DOOMEK bot: average 2945 us, longest 58728 us per tic
+DOOMEK 74.5 fps, tics 34.9/s, shrink 2036 us, picture 4449 us, SPI 1403 us, free: internal 117 KB (largest 31), PSRAM 2774 KB
+DOOMEK bot: average 3653 us, longest 73950 us per tic
+DOOMEK 48.8 fps, tics 35.0/s, shrink 2180 us, picture 4494 us, SPI 1417 us, free: internal 117 KB (largest 31), PSRAM 2774 KB
+DOOMEK bot: average 5709 us, longest 79570 us per tic
+DOOMEK 77.3 fps, tics 34.9/s, shrink 2257 us, picture 4455 us, SPI 1401 us, free: internal 117 KB (largest 31), PSRAM 2774 KB
+DOOMEK bot: average 3760 us, longest 79203 us per tic
+DOOMEK 99.3 fps, tics 34.9/s, shrink 2026 us, picture 4463 us, SPI 1392 us, free: internal 117 KB (largest 31), PSRAM 2774 KB
+DOOMEK bot: average 2908 us, longest 5979 us per tic
+DOOMEK 56.8 fps, tics 34.9/s, shrink 2041 us, picture 4503 us, SPI 1418 us, free: internal 117 KB (largest 31), PSRAM 2768 KB
+DOOMEK bot: average 4346 us, longest 27376 us per tic
+DOOMEK 58.3 fps, tics 34.9/s, shrink 2036 us, picture 4498 us, SPI 1416 us, free: internal 117 KB (largest 31), PSRAM 2768 KB
+DOOMEK bot: average 4194 us, longest 26780 us per tic
+DOOMEK 60.9 fps, tics 35.0/s, shrink 2019 us, picture 4510 us, SPI 1416 us, free: internal 117 KB (largest 31), PSRAM 2768 KB
+DOOMEK bot: average 3914 us, longest 24154 us per tic
+DOOMEK 58.7 fps, tics 34.9/s, shrink 2014 us, picture 4512 us, SPI 1415 us, free: internal 117 KB (largest 31), PSRAM 2768 KB
+DOOMEK bot: average 3669 us, longest 22419 us per tic
+DOOMEK 77.7 fps, tics 34.9/s, shrink 2020 us, picture 4435 us, SPI 1402 us, free: internal 117 KB (largest 31), PSRAM 2768 KB
+DOOMEK bot: average 2984 us, longest 28479 us per tic
+DOOMEK 88.5 fps, tics 34.9/s, shrink 2017 us, picture 4426 us, SPI 1398 us, free: internal 117 KB (largest 31), PSRAM 2763 KB
+DOOMEK bot: average 3036 us, longest 19227 us per tic
+DOOMEK 88.5 fps, tics 34.9/s, shrink 2016 us, picture 4427 us, SPI 1400 us, free: internal 117 KB (largest 31), PSRAM 2763 KB
+DOOMEK bot: average 3483 us, longest 16009 us per tic
+DOOMEK 80.7 fps, tics 35.1/s, shrink 2226 us, picture 4445 us, SPI 1402 us, free: internal 117 KB (largest 31), PSRAM 2763 KB
+DOOMEK bot: average 3063 us, longest 11640 us per tic
+DOOMEK 72.7 fps, tics 34.9/s, shrink 2181 us, picture 4461 us, SPI 1408 us, free: internal 117 KB (largest 31), PSRAM 2752 KB
+DOOMEK bot: average 3352 us, longest 9615 us per tic
+DOOMEK 80.1 fps, tics 34.9/s, shrink 2277 us, picture 4449 us, SPI 1403 us, free: internal 117 KB (largest 31), PSRAM 2752 KB
+DOOMEK bot: average 2562 us, longest 14592 us per tic
+DOOMEK 92.9 fps, tics 34.9/s, shrink 2014 us, picture 4433 us, SPI 1396 us, free: internal 117 KB (largest 31), PSRAM 2742 KB
+DOOMEK bot: average 2887 us, longest 31557 us per tic
+DOOMEK 65.9 fps, tics 34.9/s, shrink 2099 us, picture 4497 us, SPI 1411 us, free: internal 117 KB (largest 31), PSRAM 2738 KB
+DOOMEK bot: average 3557 us, longest 56996 us per tic
+DOOMEK 93.7 fps, tics 34.9/s, shrink 2050 us, picture 4426 us, SPI 1396 us, free: internal 117 KB (largest 31), PSRAM 2738 KB
+DOOMEK bot: average 3160 us, longest 57455 us per tic
+DOOMEK 94.2 fps, tics 35.1/s, shrink 2012 us, picture 4463 us, SPI 1401 us, free: internal 117 KB (largest 31), PSRAM 2738 KB
+DOOMEK bot: average 2611 us, longest 12616 us per tic
+DOOMEK 75.2 fps, tics 34.9/s, shrink 2020 us, picture 4505 us, SPI 1412 us, free: internal 117 KB (largest 31), PSRAM 2738 KB
+DOOMEK bot: average 3119 us, longest 24136 us per tic
+DOOMEK 71.7 fps, tics 34.4/s, shrink 2055 us, picture 4510 us, SPI 1410 us, free: internal 117 KB (largest 31), PSRAM 2738 KB
+DOOMEK bot: average 3720 us, longest 56698 us per tic
+DOOMEK 82.6 fps, tics 35.3/s, shrink 2015 us, picture 4465 us, SPI 1403 us, free: internal 117 KB (largest 31), PSRAM 2738 KB
+DOOMEK bot: average 2802 us, longest 30978 us per tic
+DOOMEK 92.5 fps, tics 34.9/s, shrink 2178 us, picture 4412 us, SPI 1400 us, free: internal 117 KB (largest 31), PSRAM 2738 KB
+DOOMEK bot: average 2683 us, longest 17597 us per tic
+DOOMEK 93.9 fps, tics 34.9/s, shrink 2176 us, picture 4392 us, SPI 1393 us, free: internal 117 KB (largest 31), PSRAM 2738 KB
+DOOMEK bot: average 2537 us, longest 17169 us per tic
+DOOMEK 95.1 fps, tics 34.9/s, shrink 2176 us, picture 4385 us, SPI 1393 us, free: internal 117 KB (largest 31), PSRAM 2738 KB
+DOOMEK bot: average 2386 us, longest 15861 us per tic
+DOOMEK 93.5 fps, tics 34.9/s, shrink 2022 us, picture 4397 us, SPI 1399 us, free: internal 117 KB (largest 31), PSRAM 2738 KB
+DOOMEK bot: average 2378 us, longest 10393 us per tic
+DOOMEK 94.3 fps, tics 28.7/s, shrink 2152 us, picture 4386 us, SPI 1381 us, free: internal 117 KB (largest 31), PSRAM 2738 KB
+DOOMEK bot: average 1544 us, longest 2068 us per tic
+DOOMEK 105.3 fps, tics 34.9/s, shrink 2181 us, picture 4332 us, SPI 1360 us, free: internal 117 KB (largest 31), PSRAM 2738 KB
+DOOMEK bot: average 14 us, longest 19 us per tic
+DOOMEK grid: 2134 ms, 885 KB
+DOOMEK 13:30 E1M6 health 115
+DOOMEK 40.2 fps, tics 13.4/s, shrink 2066 us, picture 4326 us, SPI 1358 us, free: internal 117 KB (largest 31), PSRAM 2258 KB
+DOOMEK bot: average 42680 us, longest 3064148 us per tic
+DOOMEK 60.6 fps, tics 27.7/s, shrink 2088 us, picture 4446 us, SPI 1401 us, free: internal 117 KB (largest 31), PSRAM 2354 KB
+DOOMEK bot: average 4701 us, longest 46215 us per tic
+DOOMEK 60.5 fps, tics 34.9/s, shrink 2013 us, picture 4488 us, SPI 1415 us, free: internal 117 KB (largest 31), PSRAM 2347 KB
+DOOMEK bot: average 5753 us, longest 51186 us per tic
+DOOMEK 54.7 fps, tics 35.0/s, shrink 2017 us, picture 4519 us, SPI 1422 us, free: internal 117 KB (largest 31), PSRAM 2347 KB
+DOOMEK bot: average 5103 us, longest 23828 us per tic
+DOOMEK 56.3 fps, tics 34.9/s, shrink 2027 us, picture 4520 us, SPI 1419 us, free: internal 117 KB (largest 31), PSRAM 2347 KB
+DOOMEK bot: average 4885 us, longest 20421 us per tic
+DOOMEK 59.5 fps, tics 34.9/s, shrink 2101 us, picture 4520 us, SPI 1413 us, free: internal 117 KB (largest 31), PSRAM 2347 KB
+DOOMEK bot: average 4906 us, longest 60780 us per tic
+DOOMEK 59.1 fps, tics 35.0/s, shrink 2042 us, picture 4499 us, SPI 1414 us, free: internal 117 KB (largest 31), PSRAM 2347 KB
+DOOMEK bot: average 5985 us, longest 69191 us per tic
+DOOMEK 49.6 fps, tics 34.3/s, shrink 2014 us, picture 4535 us, SPI 1426 us, free: internal 117 KB (largest 31), PSRAM 2347 KB
+DOOMEK bot: average 6694 us, longest 74038 us per tic
+DOOMEK 64.2 fps, tics 35.7/s, shrink 2116 us, picture 4479 us, SPI 1409 us, free: internal 117 KB (largest 31), PSRAM 2347 KB
+DOOMEK bot: average 5160 us, longest 75558 us per tic
+DOOMEK 68.3 fps, tics 34.8/s, shrink 2200 us, picture 4473 us, SPI 1407 us, free: internal 117 KB (largest 31), PSRAM 2347 KB
+DOOMEK bot: average 4732 us, longest 76002 us per tic
+DOOMEK 69.3 fps, tics 35.0/s, shrink 2015 us, picture 4495 us, SPI 1408 us, free: internal 117 KB (largest 31), PSRAM 2347 KB
+DOOMEK bot: average 4435 us, longest 28773 us per tic
+DOOMEK 62.9 fps, tics 34.9/s, shrink 2077 us, picture 4525 us, SPI 1416 us, free: internal 117 KB (largest 31), PSRAM 2347 KB
+DOOMEK bot: average 4056 us, longest 24746 us per tic
+DOOMEK 63.7 fps, tics 34.9/s, shrink 2183 us, picture 4498 us, SPI 1414 us, free: internal 117 KB (largest 31), PSRAM 2347 KB
+DOOMEK bot: average 4613 us, longest 86698 us per tic
+DOOMEK 73.4 fps, tics 34.9/s, shrink 2036 us, picture 4480 us, SPI 1404 us, free: internal 117 KB (largest 31), PSRAM 2347 KB
+DOOMEK bot: average 4861 us, longest 78706 us per tic
+DOOMEK 60.6 fps, tics 35.0/s, shrink 2230 us, picture 4482 us, SPI 1410 us, free: internal 117 KB (largest 31), PSRAM 2347 KB
+DOOMEK bot: average 5734 us, longest 67459 us per tic
+DOOMEK 60.3 fps, tics 34.9/s, shrink 2150 us, picture 4480 us, SPI 1420 us, free: internal 117 KB (largest 31), PSRAM 2347 KB
+DOOMEK bot: average 5062 us, longest 11413 us per tic
+DOOMEK 68.5 fps, tics 34.9/s, shrink 2011 us, picture 4442 us, SPI 1408 us, free: internal 117 KB (largest 31), PSRAM 2347 KB
+DOOMEK bot: average 4337 us, longest 21697 us per tic
+DOOMEK 57.4 fps, tics 35.1/s, shrink 2036 us, picture 4477 us, SPI 1416 us, free: internal 117 KB (largest 31), PSRAM 2347 KB
+DOOMEK bot: average 6455 us, longest 137289 us per tic
+DOOMEK 43.5 fps, tics 34.9/s, shrink 2015 us, picture 4500 us, SPI 1421 us, free: internal 117 KB (largest 31), PSRAM 2347 KB
+DOOMEK bot: average 8117 us, longest 140949 us per tic
+DOOMEK 52.3 fps, tics 34.9/s, shrink 2013 us, picture 4504 us, SPI 1415 us, free: internal 117 KB (largest 31), PSRAM 2347 KB
+DOOMEK bot: average 6632 us, longest 134188 us per tic
+DOOMEK 74.3 fps, tics 35.0/s, shrink 2195 us, picture 4435 us, SPI 1403 us, free: internal 117 KB (largest 31), PSRAM 2347 KB
+DOOMEK bot: average 4266 us, longest 127143 us per tic
+DOOMEK 70.0 fps, tics 34.9/s, shrink 2036 us, picture 4442 us, SPI 1405 us, free: internal 117 KB (largest 31), PSRAM 2338 KB
+DOOMEK bot: average 5478 us, longest 153862 us per tic
+DOOMEK 64.9 fps, tics 35.0/s, shrink 2020 us, picture 4471 us, SPI 1413 us, free: internal 117 KB (largest 31), PSRAM 2338 KB
+DOOMEK bot: average 6111 us, longest 143696 us per tic
+DOOMEK 76.9 fps, tics 34.9/s, shrink 2156 us, picture 4460 us, SPI 1403 us, free: internal 117 KB (largest 31), PSRAM 2327 KB
+DOOMEK bot: average 4256 us, longest 92920 us per tic
+DOOMEK 59.7 fps, tics 34.9/s, shrink 2014 us, picture 4498 us, SPI 1416 us, free: internal 117 KB (largest 31), PSRAM 2320 KB
+DOOMEK bot: average 5177 us, longest 46827 us per tic
+DOOMEK 61.1 fps, tics 34.9/s, shrink 2057 us, picture 4493 us, SPI 1418 us, free: internal 117 KB (largest 31), PSRAM 2320 KB
+DOOMEK bot: average 5049 us, longest 36274 us per tic
+DOOMEK 62.2 fps, tics 35.1/s, shrink 2177 us, picture 4496 us, SPI 1415 us, free: internal 117 KB (largest 31), PSRAM 2320 KB
+DOOMEK bot: average 4175 us, longest 36316 us per tic
+DOOMEK 56.7 fps, tics 34.8/s, shrink 2081 us, picture 4509 us, SPI 1416 us, free: internal 117 KB (largest 31), PSRAM 2320 KB
+DOOMEK bot: average 4086 us, longest 28231 us per tic
+DOOMEK 65.6 fps, tics 35.0/s, shrink 2036 us, picture 4485 us, SPI 1408 us, free: internal 117 KB (largest 31), PSRAM 2320 KB
+DOOMEK bot: average 4154 us, longest 49559 us per tic
+DOOMEK 56.9 fps, tics 35.0/s, shrink 2024 us, picture 4500 us, SPI 1413 us, free: internal 117 KB (largest 31), PSRAM 2300 KB
+DOOMEK bot: average 4097 us, longest 27760 us per tic
+DOOMEK 68.7 fps, tics 34.9/s, shrink 2177 us, picture 4441 us, SPI 1406 us, free: internal 117 KB (largest 31), PSRAM 2281 KB
+DOOMEK bot: average 4462 us, longest 117178 us per tic
+DOOMEK 54.5 fps, tics 34.9/s, shrink 2038 us, picture 4472 us, SPI 1412 us, free: internal 117 KB (largest 31), PSRAM 2281 KB
+DOOMEK bot: average 6292 us, longest 129693 us per tic
+DOOMEK 54.9 fps, tics 35.0/s, shrink 2121 us, picture 4463 us, SPI 1414 us, free: internal 117 KB (largest 31), PSRAM 2281 KB
+DOOMEK bot: average 5539 us, longest 98097 us per tic
+DOOMEK 43.7 fps, tics 34.9/s, shrink 2075 us, picture 4524 us, SPI 1422 us, free: internal 117 KB (largest 31), PSRAM 2281 KB
+DOOMEK bot: average 5569 us, longest 39988 us per tic
+DOOMEK 65.9 fps, tics 34.9/s, shrink 2041 us, picture 4486 us, SPI 1412 us, free: internal 117 KB (largest 31), PSRAM 2281 KB
+DOOMEK bot: average 4139 us, longest 14540 us per tic
+DOOMEK 69.3 fps, tics 35.0/s, shrink 2111 us, picture 4486 us, SPI 1413 us, free: internal 117 KB (largest 31), PSRAM 2266 KB
+DOOMEK bot: average 3938 us, longest 13027 us per tic
+DOOMEK 59.1 fps, tics 34.9/s, shrink 2068 us, picture 4494 us, SPI 1416 us, free: internal 117 KB (largest 31), PSRAM 2266 KB
+DOOMEK bot: average 4020 us, longest 13814 us per tic
+DOOMEK 72.3 fps, tics 34.9/s, shrink 2123 us, picture 4449 us, SPI 1407 us, free: internal 117 KB (largest 31), PSRAM 2266 KB
+DOOMEK bot: average 3597 us, longest 13303 us per tic
+DOOMEK 53.6 fps, tics 35.0/s, shrink 2037 us, picture 4492 us, SPI 1417 us, free: internal 117 KB (largest 31), PSRAM 2266 KB
+DOOMEK bot: average 4024 us, longest 11731 us per tic
+DOOMEK 56.3 fps, tics 34.9/s, shrink 2014 us, picture 4498 us, SPI 1419 us, free: internal 117 KB (largest 31), PSRAM 2266 KB
+DOOMEK bot: average 2966 us, longest 4183 us per tic
+DOOMEK 84.9 fps, tics 34.9/s, shrink 2173 us, picture 4430 us, SPI 1398 us, free: internal 117 KB (largest 31), PSRAM 2266 KB
+DOOMEK bot: average 3102 us, longest 34969 us per tic
+DOOMEK 80.7 fps, tics 34.9/s, shrink 2074 us, picture 4443 us, SPI 1401 us, free: internal 117 KB (largest 31), PSRAM 2266 KB
+DOOMEK bot: average 3583 us, longest 27946 us per tic
+DOOMEK 50.7 fps, tics 34.9/s, shrink 2036 us, picture 4502 us, SPI 1419 us, free: internal 117 KB (largest 31), PSRAM 2266 KB
+DOOMEK bot: average 3995 us, longest 20869 us per tic
+DOOMEK 52.2 fps, tics 35.0/s, shrink 2014 us, picture 4502 us, SPI 1420 us, free: internal 117 KB (largest 31), PSRAM 2266 KB
+DOOMEK bot: average 3711 us, longest 19639 us per tic
+DOOMEK 80.1 fps, tics 27.5/s, shrink 2159 us, picture 4407 us, SPI 1389 us, free: internal 117 KB (largest 31), PSRAM 2266 KB
+DOOMEK bot: average 2270 us, longest 11717 us per tic
+DOOMEK 101.7 fps, tics 34.9/s, shrink 2222 us, picture 4328 us, SPI 1360 us, free: internal 117 KB (largest 31), PSRAM 2266 KB
+DOOMEK bot: average 14 us, longest 19 us per tic
+DOOMEK grid: 1581 ms, 734 KB
+DOOMEK 17:16 E1M7 health 101
+DOOMEK 46.2 fps, tics 12.9/s, shrink 2011 us, picture 4313 us, SPI 1359 us, free: internal 117 KB (largest 31), PSRAM 2301 KB
+DOOMEK bot: average 30352 us, longest 2030492 us per tic
+DOOMEK 86.5 fps, tics 35.3/s, shrink 2035 us, picture 4417 us, SPI 1394 us, free: internal 117 KB (largest 31), PSRAM 2409 KB
+DOOMEK bot: average 4204 us, longest 30939 us per tic
+DOOMEK 56.9 fps, tics 34.8/s, shrink 2036 us, picture 4510 us, SPI 1417 us, free: internal 117 KB (largest 31), PSRAM 2409 KB
+DOOMEK bot: average 5518 us, longest 31761 us per tic
+DOOMEK 52.6 fps, tics 35.0/s, shrink 2016 us, picture 4519 us, SPI 1420 us, free: internal 117 KB (largest 31), PSRAM 2409 KB
+DOOMEK bot: average 5716 us, longest 29831 us per tic
+DOOMEK 73.3 fps, tics 34.9/s, shrink 2042 us, picture 4454 us, SPI 1405 us, free: internal 117 KB (largest 31), PSRAM 2392 KB
+DOOMEK bot: average 4579 us, longest 29778 us per tic
+DOOMEK 60.0 fps, tics 35.1/s, shrink 2036 us, picture 4469 us, SPI 1411 us, free: internal 117 KB (largest 31), PSRAM 2392 KB
+DOOMEK bot: average 4433 us, longest 16965 us per tic
+DOOMEK 110.2 fps, tics 34.9/s, shrink 2175 us, picture 4387 us, SPI 1389 us, free: internal 117 KB (largest 31), PSRAM 2392 KB
+DOOMEK bot: average 2910 us, longest 10216 us per tic
+DOOMEK 84.2 fps, tics 34.8/s, shrink 2062 us, picture 4423 us, SPI 1398 us, free: internal 117 KB (largest 31), PSRAM 2392 KB
+DOOMEK bot: average 3679 us, longest 57619 us per tic
+DOOMEK 69.0 fps, tics 35.0/s, shrink 2036 us, picture 4457 us, SPI 1409 us, free: internal 117 KB (largest 31), PSRAM 2392 KB
+DOOMEK bot: average 4653 us, longest 59227 us per tic
+DOOMEK 63.5 fps, tics 34.9/s, shrink 2042 us, picture 4484 us, SPI 1410 us, free: internal 117 KB (largest 31), PSRAM 2392 KB
+DOOMEK bot: average 5016 us, longest 62262 us per tic
+DOOMEK 53.7 fps, tics 34.9/s, shrink 2042 us, picture 4516 us, SPI 1415 us, free: internal 117 KB (largest 31), PSRAM 2392 KB
+DOOMEK bot: average 5685 us, longest 60710 us per tic
+DOOMEK 57.0 fps, tics 35.0/s, shrink 2025 us, picture 4488 us, SPI 1415 us, free: internal 117 KB (largest 31), PSRAM 2392 KB
+DOOMEK bot: average 5635 us, longest 61303 us per tic
+DOOMEK 60.1 fps, tics 34.9/s, shrink 2178 us, picture 4505 us, SPI 1415 us, free: internal 117 KB (largest 31), PSRAM 2392 KB
+DOOMEK bot: average 4464 us, longest 59804 us per tic
+DOOMEK 75.9 fps, tics 34.9/s, shrink 2154 us, picture 4455 us, SPI 1407 us, free: internal 117 KB (largest 31), PSRAM 2392 KB
+DOOMEK bot: average 4499 us, longest 53148 us per tic
+DOOMEK 80.4 fps, tics 35.0/s, shrink 2026 us, picture 4457 us, SPI 1404 us, free: internal 117 KB (largest 31), PSRAM 2392 KB
+DOOMEK bot: average 3675 us, longest 36557 us per tic
+DOOMEK 76.3 fps, tics 34.9/s, shrink 2019 us, picture 4470 us, SPI 1404 us, free: internal 117 KB (largest 31), PSRAM 2392 KB
+DOOMEK bot: average 4044 us, longest 27250 us per tic
+DOOMEK 86.1 fps, tics 34.9/s, shrink 2099 us, picture 4450 us, SPI 1401 us, free: internal 117 KB (largest 31), PSRAM 2392 KB
+DOOMEK bot: average 3173 us, longest 14105 us per tic
+DOOMEK 99.2 fps, tics 35.0/s, shrink 2246 us, picture 4402 us, SPI 1396 us, free: internal 117 KB (largest 31), PSRAM 2392 KB
+DOOMEK bot: average 2862 us, longest 9256 us per tic
+DOOMEK 90.1 fps, tics 34.9/s, shrink 2178 us, picture 4407 us, SPI 1403 us, free: internal 117 KB (largest 31), PSRAM 2392 KB
+DOOMEK bot: average 2874 us, longest 11317 us per tic
+DOOMEK 85.7 fps, tics 34.9/s, shrink 2176 us, picture 4408 us, SPI 1400 us, free: internal 117 KB (largest 31), PSRAM 2392 KB
+DOOMEK bot: average 2984 us, longest 58827 us per tic
+DOOMEK 89.3 fps, tics 34.9/s, shrink 2022 us, picture 4408 us, SPI 1398 us, free: internal 117 KB (largest 31), PSRAM 2392 KB
+DOOMEK bot: average 3777 us, longest 61261 us per tic
+DOOMEK 62.3 fps, tics 34.9/s, shrink 2229 us, picture 4488 us, SPI 1416 us, free: internal 117 KB (largest 31), PSRAM 2392 KB
+DOOMEK bot: average 4658 us, longest 61008 us per tic
+DOOMEK 66.6 fps, tics 35.0/s, shrink 2085 us, picture 4478 us, SPI 1410 us, free: internal 117 KB (largest 31), PSRAM 2392 KB
+DOOMEK bot: average 4693 us, longest 60633 us per tic
+DOOMEK 66.1 fps, tics 34.9/s, shrink 2350 us, picture 4497 us, SPI 1412 us, free: internal 117 KB (largest 31), PSRAM 2392 KB
+DOOMEK bot: average 4328 us, longest 55267 us per tic
+DOOMEK 74.3 fps, tics 34.9/s, shrink 2014 us, picture 4476 us, SPI 1410 us, free: internal 117 KB (largest 31), PSRAM 2390 KB
+DOOMEK bot: average 3366 us, longest 49790 us per tic
+DOOMEK 92.1 fps, tics 34.9/s, shrink 2261 us, picture 4444 us, SPI 1398 us, free: internal 117 KB (largest 31), PSRAM 2390 KB
+DOOMEK bot: average 2979 us, longest 19737 us per tic
+DOOMEK 68.5 fps, tics 35.0/s, shrink 2036 us, picture 4496 us, SPI 1412 us, free: internal 117 KB (largest 31), PSRAM 2390 KB
+DOOMEK bot: average 3619 us, longest 85804 us per tic
+DOOMEK 73.2 fps, tics 34.9/s, shrink 2176 us, picture 4476 us, SPI 1406 us, free: internal 117 KB (largest 31), PSRAM 2390 KB
+DOOMEK bot: average 3661 us, longest 86060 us per tic
+DOOMEK 80.1 fps, tics 34.2/s, shrink 2020 us, picture 4459 us, SPI 1400 us, free: internal 117 KB (largest 31), PSRAM 2390 KB
+DOOMEK bot: average 4535 us, longest 90290 us per tic
+DOOMEK 70.5 fps, tics 35.7/s, shrink 2014 us, picture 4468 us, SPI 1411 us, free: internal 117 KB (largest 31), PSRAM 2390 KB
+DOOMEK bot: average 4681 us, longest 95070 us per tic
+DOOMEK 75.7 fps, tics 34.9/s, shrink 2154 us, picture 4466 us, SPI 1405 us, free: internal 117 KB (largest 31), PSRAM 2390 KB
+DOOMEK bot: average 3959 us, longest 96534 us per tic
+DOOMEK 71.9 fps, tics 34.9/s, shrink 2262 us, picture 4489 us, SPI 1409 us, free: internal 117 KB (largest 31), PSRAM 2390 KB
+DOOMEK bot: average 3221 us, longest 22299 us per tic
+DOOMEK 79.7 fps, tics 35.0/s, shrink 2021 us, picture 4474 us, SPI 1407 us, free: internal 117 KB (largest 31), PSRAM 2390 KB
+DOOMEK bot: average 3156 us, longest 11765 us per tic
+DOOMEK 81.3 fps, tics 34.9/s, shrink 2177 us, picture 4468 us, SPI 1404 us, free: internal 117 KB (largest 31), PSRAM 2390 KB
+DOOMEK bot: average 2610 us, longest 13159 us per tic
+DOOMEK 92.9 fps, tics 34.9/s, shrink 2178 us, picture 4427 us, SPI 1400 us, free: internal 117 KB (largest 31), PSRAM 2379 KB
+DOOMEK bot: average 2648 us, longest 26905 us per tic
+DOOMEK 86.1 fps, tics 34.9/s, shrink 2177 us, picture 4451 us, SPI 1401 us, free: internal 117 KB (largest 31), PSRAM 2375 KB
+DOOMEK bot: average 2985 us, longest 27241 us per tic
+DOOMEK 73.9 fps, tics 34.9/s, shrink 2036 us, picture 4480 us, SPI 1411 us, free: internal 117 KB (largest 31), PSRAM 2375 KB
+DOOMEK bot: average 3358 us, longest 37435 us per tic
+DOOMEK 62.7 fps, tics 34.9/s, shrink 2184 us, picture 4503 us, SPI 1418 us, free: internal 117 KB (largest 31), PSRAM 2375 KB
+DOOMEK bot: average 3482 us, longest 25664 us per tic
+DOOMEK 77.9 fps, tics 35.1/s, shrink 2182 us, picture 4476 us, SPI 1407 us, free: internal 117 KB (largest 31), PSRAM 2375 KB
+DOOMEK bot: average 2550 us, longest 18925 us per tic
+DOOMEK 64.6 fps, tics 27.6/s, shrink 2178 us, picture 4441 us, SPI 1399 us, free: internal 117 KB (largest 31), PSRAM 2375 KB
+DOOMEK bot: average 2187 us, longest 9215 us per tic
+DOOMEK 103.3 fps, tics 34.9/s, shrink 2152 us, picture 4330 us, SPI 1360 us, free: internal 117 KB (largest 31), PSRAM 2375 KB
+DOOMEK bot: average 14 us, longest 54 us per tic
+DOOMEK 42.9 fps, tics 14.4/s, shrink 2011 us, picture 4327 us, SPI 1359 us, free: internal 117 KB (largest 31), PSRAM 456 KB
+DOOMEK bot: average 11 us, longest 19 us per tic
+DOOMEK grid: 4682 ms, 2271 KB
+DOOMEK 20:37 E1M8 health 100
+DOOMEK 8.5 fps, tics 0.0/s, shrink 2017 us, picture 4235 us, SPI 1364 us, free: internal 117 KB (largest 31), PSRAM 702 KB
+DOOMEK bot: average 6774640 us, longest 6774640 us per tic
+DOOMEK 88.1 fps, tics 35.8/s, shrink 2199 us, picture 4422 us, SPI 1393 us, free: internal 117 KB (largest 31), PSRAM 800 KB
+DOOMEK bot: average 2584 us, longest 28258 us per tic
+DOOMEK 79.5 fps, tics 34.9/s, shrink 2177 us, picture 4416 us, SPI 1401 us, free: internal 117 KB (largest 31), PSRAM 800 KB
+DOOMEK bot: average 2605 us, longest 38460 us per tic
+DOOMEK 96.5 fps, tics 34.9/s, shrink 2020 us, picture 4426 us, SPI 1393 us, free: internal 117 KB (largest 31), PSRAM 800 KB
+DOOMEK bot: average 1824 us, longest 26863 us per tic
+DOOMEK 70.5 fps, tics 34.9/s, shrink 2036 us, picture 4471 us, SPI 1408 us, free: internal 117 KB (largest 31), PSRAM 800 KB
+DOOMEK bot: average 2786 us, longest 48892 us per tic
+DOOMEK 77.0 fps, tics 35.1/s, shrink 2043 us, picture 4461 us, SPI 1405 us, free: internal 117 KB (largest 31), PSRAM 800 KB
+DOOMEK bot: average 2240 us, longest 24478 us per tic
+DOOMEK 99.0 fps, tics 34.9/s, shrink 2207 us, picture 4369 us, SPI 1390 us, free: internal 117 KB (largest 31), PSRAM 800 KB
+DOOMEK bot: average 1672 us, longest 20913 us per tic
+DOOMEK 97.4 fps, tics 34.9/s, shrink 2043 us, picture 4378 us, SPI 1392 us, free: internal 117 KB (largest 31), PSRAM 800 KB
+DOOMEK bot: average 1732 us, longest 51506 us per tic
+DOOMEK 90.2 fps, tics 34.9/s, shrink 2050 us, picture 4418 us, SPI 1397 us, free: internal 117 KB (largest 31), PSRAM 800 KB
+DOOMEK bot: average 1633 us, longest 27587 us per tic
+DOOMEK 109.1 fps, tics 35.1/s, shrink 2293 us, picture 4381 us, SPI 1388 us, free: internal 117 KB (largest 31), PSRAM 779 KB
+DOOMEK bot: average 1747 us, longest 32736 us per tic
+DOOMEK 67.6 fps, tics 33.1/s, shrink 2036 us, picture 4377 us, SPI 1387 us, free: internal 117 KB (largest 31), PSRAM 730 KB
+DOOMEK bot: average 12114 us, longest 31439 us per tic
+DOOMEK 4.5 fps, tics 29.8/s, shrink 2041 us, picture 4303 us, SPI 1397 us, free: internal 117 KB (largest 31), PSRAM 664 KB
+DOOMEK bot: average 31046 us, longest 38355 us per tic
+DOOMEK 14.1 fps, tics 34.6/s, shrink 2037 us, picture 4352 us, SPI 1402 us, free: internal 117 KB (largest 31), PSRAM 638 KB
+DOOMEK bot: average 23349 us, longest 34774 us per tic
+DOOMEK 21.3 fps, tics 35.5/s, shrink 2015 us, picture 4426 us, SPI 1414 us, free: internal 117 KB (largest 31), PSRAM 633 KB
+DOOMEK bot: average 20930 us, longest 32201 us per tic
+DOOMEK 29.0 fps, tics 35.0/s, shrink 2142 us, picture 4447 us, SPI 1414 us, free: internal 117 KB (largest 31), PSRAM 633 KB
+DOOMEK bot: average 16152 us, longest 24145 us per tic
+DOOMEK 36.9 fps, tics 34.9/s, shrink 2028 us, picture 4467 us, SPI 1419 us, free: internal 117 KB (largest 31), PSRAM 623 KB
+DOOMEK bot: average 13846 us, longest 19398 us per tic
+DOOMEK 30.8 fps, tics 35.0/s, shrink 2036 us, picture 4467 us, SPI 1419 us, free: internal 117 KB (largest 31), PSRAM 594 KB
+DOOMEK bot: average 15013 us, longest 21076 us per tic
+DOOMEK 34.3 fps, tics 34.9/s, shrink 2159 us, picture 4470 us, SPI 1421 us, free: internal 117 KB (largest 31), PSRAM 583 KB
+DOOMEK bot: average 14230 us, longest 19801 us per tic
+DOOMEK 38.2 fps, tics 35.0/s, shrink 2208 us, picture 4462 us, SPI 1418 us, free: internal 117 KB (largest 31), PSRAM 579 KB
+DOOMEK bot: average 13615 us, longest 18131 us per tic
+DOOMEK 52.3 fps, tics 34.9/s, shrink 2058 us, picture 4437 us, SPI 1410 us, free: internal 117 KB (largest 31), PSRAM 579 KB
+DOOMEK bot: average 10080 us, longest 14868 us per tic
+DOOMEK 90.8 fps, tics 34.3/s, shrink 2011 us, picture 4393 us, SPI 1396 us, free: internal 117 KB (largest 31), PSRAM 579 KB
+DOOMEK bot: average 3270 us, longest 300382 us per tic
+DOOMEK 70.1 fps, tics 28.9/s, shrink 2245 us, picture 4445 us, SPI 1396 us, free: internal 117 KB (largest 31), PSRAM 569 KB
+DOOMEK bot: average 8735 us, longest 1030845 us per tic
+DOOMEK 117.1 fps, tics 34.9/s, shrink 2210 us, picture 4363 us, SPI 1386 us, free: internal 117 KB (largest 31), PSRAM 569 KB
+DOOMEK bot: average 1529 us, longest 14039 us per tic
+DOOMEK 82.7 fps, tics 29.1/s, shrink 2185 us, picture 4414 us, SPI 1390 us, free: internal 117 KB (largest 31), PSRAM 569 KB
+DOOMEK bot: average 8410 us, longest 1014606 us per tic
+DOOMEK 85.9 fps, tics 34.9/s, shrink 2011 us, picture 4435 us, SPI 1400 us, free: internal 117 KB (largest 31), PSRAM 554 KB
+DOOMEK bot: average 1513 us, longest 2357 us per tic
+DOOMEK 83.6 fps, tics 27.7/s, shrink 2159 us, picture 4347 us, SPI 1375 us, free: internal 117 KB (largest 31), PSRAM 553 KB
+DOOMEK bot: average 547 us, longest 1495 us per tic
+DOOMEK 22:43 EPISODE FINISHED, deaths: 0
